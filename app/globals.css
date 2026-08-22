@@ -1,0 +1,160 @@
+@import 'tailwindcss';
+@import 'tw-animate-css';
+@import 'shadcn/tailwind.css';
+
+@custom-variant dark (&:is(.dark *));
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-destructive: var(--destructive);
+  --color-border: var(--border);
+  --color-border-strong: var(--border-strong);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+  --color-layer: var(--layer);
+  --color-layer-accent: var(--layer-accent);
+  --color-chart-1: var(--chart-1);
+  --color-chart-2: var(--chart-2);
+  --color-chart-3: var(--chart-3);
+  --color-chart-4: var(--chart-4);
+  --color-chart-5: var(--chart-5);
+
+  --font-sans: 'IBM Plex Sans', 'IBM Plex Sans Fallback', system-ui, sans-serif;
+  --font-mono: 'IBM Plex Mono', 'IBM Plex Mono Fallback', ui-monospace, monospace;
+
+  --radius-sm: 0px;
+  --radius-md: 0px;
+  --radius-lg: 0px;
+  --radius-xl: 0px;
+  --radius-2xl: 0px;
+  --radius-3xl: 0px;
+  --radius-4xl: 0px;
+}
+
+/* IBM Carbon — White theme */
+:root {
+  color-scheme: light;
+  --radius: 0rem;
+  --background: #ffffff;
+  --foreground: #161616;
+  --layer: #f4f4f4;
+  --layer-accent: #e0e0e0;
+  --card: #f4f4f4;
+  --card-foreground: #161616;
+  --popover: #ffffff;
+  --popover-foreground: #161616;
+  --primary: #0f62fe;
+  --primary-foreground: #ffffff;
+  --secondary: #e0e0e0;
+  --secondary-foreground: #161616;
+  --muted: #f4f4f4;
+  --muted-foreground: #525252;
+  --accent: #0f62fe;
+  --accent-foreground: #ffffff;
+  --destructive: #da1e28;
+  --border: #e0e0e0;
+  --border-strong: #8d8d8d;
+  --input: #f4f4f4;
+  --ring: #0f62fe;
+  --chart-1: #0f62fe;
+  --chart-2: #007d79;
+  --chart-3: #d02670;
+  --chart-4: #8a3ffc;
+  --chart-5: #1192e8;
+}
+
+/* IBM Carbon — Gray 100 theme */
+.dark {
+  color-scheme: dark;
+  --background: #161616;
+  --foreground: #f4f4f4;
+  --layer: #262626;
+  --layer-accent: #393939;
+  --card: #262626;
+  --card-foreground: #f4f4f4;
+  --popover: #262626;
+  --popover-foreground: #f4f4f4;
+  --primary: #4589ff;
+  --primary-foreground: #161616;
+  --secondary: #393939;
+  --secondary-foreground: #f4f4f4;
+  --muted: #262626;
+  --muted-foreground: #a8a8a8;
+  --accent: #4589ff;
+  --accent-foreground: #161616;
+  --destructive: #fa4d56;
+  --border: #393939;
+  --border-strong: #6f6f6f;
+  --input: #393939;
+  --ring: #4589ff;
+  --chart-1: #4589ff;
+  --chart-2: #08bdba;
+  --chart-3: #ee5396;
+  --chart-4: #a56eff;
+  --chart-5: #33b1ff;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root:not(.light) {
+    color-scheme: dark;
+    --background: #161616;
+    --foreground: #f4f4f4;
+    --layer: #262626;
+    --layer-accent: #393939;
+    --card: #262626;
+    --card-foreground: #f4f4f4;
+    --popover: #262626;
+    --popover-foreground: #f4f4f4;
+    --primary: #4589ff;
+    --primary-foreground: #161616;
+    --secondary: #393939;
+    --secondary-foreground: #f4f4f4;
+    --muted: #262626;
+    --muted-foreground: #a8a8a8;
+    --accent: #4589ff;
+    --accent-foreground: #161616;
+    --destructive: #fa4d56;
+    --border: #393939;
+    --border-strong: #6f6f6f;
+    --input: #393939;
+    --ring: #4589ff;
+    --chart-1: #4589ff;
+    --chart-2: #08bdba;
+    --chart-3: #ee5396;
+    --chart-4: #a56eff;
+    --chart-5: #33b1ff;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground;
+    font-feature-settings: 'ss01';
+  }
+  ::selection {
+    background: var(--primary);
+    color: var(--primary-foreground);
+  }
+}
+
+@utility carbon-grid {
+  background-image: linear-gradient(to right, var(--border) 1px, transparent 1px),
+    linear-gradient(to bottom, var(--border) 1px, transparent 1px);
+  background-size: 16px 16px;
+}
