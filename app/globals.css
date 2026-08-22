@@ -107,38 +107,6 @@
   --chart-5: #33b1ff;
 }
 
-@media (prefers-color-scheme: dark) {
-  :root:not(.light) {
-    color-scheme: dark;
-    --background: #161616;
-    --foreground: #f4f4f4;
-    --layer: #262626;
-    --layer-accent: #393939;
-    --card: #262626;
-    --card-foreground: #f4f4f4;
-    --popover: #262626;
-    --popover-foreground: #f4f4f4;
-    --primary: #4589ff;
-    --primary-foreground: #161616;
-    --secondary: #393939;
-    --secondary-foreground: #f4f4f4;
-    --muted: #262626;
-    --muted-foreground: #a8a8a8;
-    --accent: #4589ff;
-    --accent-foreground: #161616;
-    --destructive: #fa4d56;
-    --border: #393939;
-    --border-strong: #6f6f6f;
-    --input: #393939;
-    --ring: #4589ff;
-    --chart-1: #4589ff;
-    --chart-2: #08bdba;
-    --chart-3: #ee5396;
-    --chart-4: #a56eff;
-    --chart-5: #33b1ff;
-  }
-}
-
 @layer base {
   * {
     @apply border-border;
