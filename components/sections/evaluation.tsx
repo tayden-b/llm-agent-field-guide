@@ -18,7 +18,7 @@ export function Evaluation() {
   return (
     <Section
       id="evaluation"
-      index="09"
+      index="11"
       eyebrow="Evaluation & guardrails"
       title="Nothing above matters without a way to tell whether it worked"
       lede="Model output is probabilistic, so quality is a measurement problem. Evals are the test suite of an AI system, and traces are its stack traces."

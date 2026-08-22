@@ -61,7 +61,7 @@ export function Tokens() {
   return (
     <Section
       id="tokens"
-      index="02"
+      index="03"
       eyebrow="Tokens & probability"
       title="A model reads numbers and answers with a probability distribution"
       lede="Text is chopped into tokens, mapped to vectors, and the model returns a score for every token in its vocabulary. Sampling turns those scores into the one word you actually see."

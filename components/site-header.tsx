@@ -1,5 +1,6 @@
 export const sections = [
   { id: 'foundations', label: 'Foundations' },
+  { id: 'stack', label: 'The stack' },
   { id: 'tokens', label: 'Tokens' },
   { id: 'transformer', label: 'Transformer' },
   { id: 'training', label: 'Training' },
@@ -7,6 +8,7 @@ export const sections = [
   { id: 'rag', label: 'Retrieval' },
   { id: 'agents', label: 'Agents' },
   { id: 'orchestration', label: 'Orchestration' },
+  { id: 'deployment', label: 'Deployment' },
   { id: 'evaluation', label: 'Evaluation' },
 ]
 

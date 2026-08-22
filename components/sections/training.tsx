@@ -28,7 +28,7 @@ export function Training() {
   return (
     <Section
       id="training"
-      index="04"
+      index="05"
       eyebrow="Training"
       title="How a pile of text becomes a model that follows instructions"
       lede="Pretraining buys raw capability; alignment converts it into something usable. They are entirely different processes with different data, costs and failure modes."

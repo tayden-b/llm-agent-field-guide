@@ -1,11 +1,13 @@
 import { Container } from '@/components/carbon/ui'
 import { Agents } from '@/components/sections/agents'
+import { Deployment } from '@/components/sections/deployment'
 import { Evaluation } from '@/components/sections/evaluation'
 import { Foundations } from '@/components/sections/foundations'
 import { Hero } from '@/components/sections/hero'
 import { Inference } from '@/components/sections/inference'
 import { Orchestration } from '@/components/sections/orchestration'
 import { Retrieval } from '@/components/sections/retrieval'
+import { Stack } from '@/components/sections/stack'
 import { Tokens } from '@/components/sections/tokens'
 import { Training } from '@/components/sections/training'
 import { Transformer } from '@/components/sections/transformer'
@@ -18,6 +20,7 @@ export default function Page() {
       <main>
         <Hero />
         <Foundations />
+        <Stack />
         <Tokens />
         <Transformer />
         <Training />
@@ -25,6 +28,7 @@ export default function Page() {
         <Retrieval />
         <Agents />
         <Orchestration />
+        <Deployment />
         <Evaluation />
       </main>
       <footer className="border-t border-border bg-layer py-8">

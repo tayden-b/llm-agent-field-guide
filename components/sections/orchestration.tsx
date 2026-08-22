@@ -38,7 +38,7 @@ export function Orchestration() {
   return (
     <Section
       id="orchestration"
-      index="08"
+      index="09"
       eyebrow="Orchestration"
       title="Five ways to wire agents together — in increasing order of regret"
       lede="Orchestration is the question of who decides what happens next: your code, one model, or a committee of models. Start at the top of this list and only move down when the task forces you to."

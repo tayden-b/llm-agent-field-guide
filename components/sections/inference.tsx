@@ -29,7 +29,7 @@ export function Inference() {
   return (
     <Section
       id="inference"
-      index="05"
+      index="06"
       eyebrow="Inference"
       title="Serving a model is a memory problem wearing a latency costume"
       lede="At runtime the model is frozen. What you control is the context you assemble, how much of it you re-send, and how many tokens you let it write."

@@ -33,7 +33,7 @@ export function Transformer() {
   return (
     <Section
       id="transformer"
-      index="03"
+      index="04"
       eyebrow="Architecture"
       title="Inside the transformer: attention, then a feed-forward layer, ninety-six times"
       lede="The block below is the entire idea. Stack it, widen it, feed it the internet, and you get a large language model."

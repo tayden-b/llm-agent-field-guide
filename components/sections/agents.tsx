@@ -62,7 +62,7 @@ export function Agents() {
   return (
     <Section
       id="agents"
-      index="07"
+      index="08"
       eyebrow="Agents"
       title="An agent is a model in a loop with tools, memory and a stopping rule"
       lede="Remove the loop and you have a chatbot. Remove the tools and you have a writer. The interesting behaviour comes from letting the model choose its own next action."

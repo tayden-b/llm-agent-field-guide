@@ -12,7 +12,7 @@ export function Retrieval() {
   return (
     <Section
       id="rag"
-      index="06"
+      index="07"
       eyebrow="Retrieval"
       title="Retrieval-augmented generation: give the model the page, not the memory"
       lede="An LLM's weights are frozen at training time. RAG solves freshness and citation by putting the relevant source text into the prompt at the moment of the question."
